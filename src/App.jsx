@@ -1,8 +1,13 @@
+import Sidebar from "./Components/Sidebar";
 import Dashboard from "./Components/Dashboard";
-import Login from "./Components/Login";
 
 function App() {
-  return <Dashboard/>;
+  return (
+    <div className="flex min-h-screen">
+      <Sidebar />
+      <Dashboard />
+    </div>
+  );
 }
 
 export default App;
