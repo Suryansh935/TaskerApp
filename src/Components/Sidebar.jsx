@@ -6,9 +6,9 @@ import arrow from "./Assets/arrow.svg";
 import add from "./Assets/add.svg";
 import settings from "./Assets/settingsFill.svg"
 
-const Sidebar = () => {
+const Sidebar = ({ categories, setCategories }) => {
   const [showCategories, setShowCategories] = useState(true);
-  const [categories, setCategories] = useState([]);
+
   const [newCategory, setNewCategory] = useState("");
   const [isAdding, setIsAdding] = useState(false);
   const [activeItem, setActiveItem] = useState("Tasks"); // Default to Tasks
